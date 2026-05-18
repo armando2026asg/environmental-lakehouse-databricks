@@ -1,5 +1,7 @@
 # Environmental Lakehouse Databricks Project
 
+
+
 End-to-end data engineering project built with Azure Databricks, Unity Catalog, Delta Lake, PySpark, and Open-Meteo APIs.
 
 The project ingests reference city data, weather forecast data, and air quality forecast data, processes them through a Medallion Architecture, and produces a Gold table ready for analytics and dashboarding.
